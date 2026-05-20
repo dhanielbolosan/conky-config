@@ -1,1 +1,1 @@
-chmod +x ~/PATH_TO_FILES/start_conky.sh
+chmod +x ~/Documents/GitHub/conky-config/start_conky.sh
